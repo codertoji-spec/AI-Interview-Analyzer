@@ -1,0 +1,40 @@
+# ──────────────────────────────────────────────────────────────
+# AI Interview Analyzer — Requirements
+# Install: pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────
+
+# ── Core ML / AI ───────────────────────────────────────────────
+openai-whisper>=20231117        # Speech-to-text transcription
+transformers>=4.35.0            # HuggingFace BERT sentiment + emotion
+torch>=2.0.0                    # PyTorch backend for transformers
+anthropic>=0.20.0               # Claude API for AI evaluation
+
+# ── Audio Processing ───────────────────────────────────────────
+librosa>=0.10.0                 # Audio feature extraction
+soundfile>=0.12.1               # Audio file I/O
+audioread>=3.0.0                # Audio backend support
+
+# ── Computer Vision ────────────────────────────────────────────
+opencv-python>=4.8.0            # Video frame extraction & processing
+mediapipe>=0.10.0               # FaceMesh — 468 landmarks for eye contact
+deepface>=0.0.79                # Facial emotion recognition (primary)
+fer>=22.5.0                     # Facial expression recognition (fallback)
+tf-keras>=2.15.0                # Required by deepface with newer TF
+
+# ── NLP ────────────────────────────────────────────────────────
+nltk>=3.8.0                     # Natural language processing utilities
+sentence-transformers>=2.2.0    # Sentence embeddings (optional)
+
+# ── Web Interface ─────────────────────────────────────────────
+streamlit>=1.28.0               # Dashboard UI
+
+# ── Data Processing ────────────────────────────────────────────
+pandas>=2.0.0                   # Data manipulation
+numpy>=1.24.0                   # Numerical computing
+
+# ── Utilities ─────────────────────────────────────────────────
+ffmpeg-python>=0.2.0            # FFmpeg Python bindings
+moviepy>=1.0.3                  # Video processing fallback
+tqdm>=4.65.0                    # Progress bars
+tiktoken>=0.5.0                 # Tokenization (used by whisper)
+more-itertools>=10.0.0          # Iterator utilities
